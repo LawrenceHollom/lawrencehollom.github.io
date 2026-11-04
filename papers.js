@@ -49,6 +49,7 @@ const PAPERS = {
 	  notes: [
 		{ name: "Lean verification", url: "https://github.com/LawrenceHollom/lean-norine/tree/main" },
 		{ name: "Annotated paper", url: "pdfs/norine-annotated.pdf" },
+		{ name: "Slides", url: "talk.html" },
 	  ]
     },
     {
