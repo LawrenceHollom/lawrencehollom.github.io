@@ -29,6 +29,13 @@ const PAPERS = {
 
   preprints: [
     {
+      url: "https://arxiv.org/abs/2611.03427",
+      title: "Proving the Komlós conjecture slowly",
+      date: 2026,
+	  notes: [
+	  ]
+    },
+    {
       url: "https://arxiv.org/abs/2607.02500",
       title: "The structure of FAC posets and the Aharoni–Korman conjecture",
       date: 2026,
