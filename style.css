@@ -39,12 +39,18 @@ h1{
 .links span{color:var(--rule);margin:0 8px;}
 .bio{margin:0 0 8px;}
 h2{
+  font-size:1.6rem;font-weight:600;text-transform:uppercase;
+  /* letter-spacing:1.5px;color:var(--muted); */
+  border-bottom:1px solid var(--rule);
+  padding-bottom:6px;margin:44px 0 18px;
+}
+h3{
   font-size:1.2rem;font-weight:600;text-transform:uppercase;
   /* letter-spacing:1.5px;color:var(--muted); */
   border-bottom:1px solid var(--rule);
   padding-bottom:6px;margin:44px 0 18px;
 }
-ul{list-style:none;margin:0;padding:0;}
+ul{list-style:disc;margin:0;padding:1em;}
 li{margin:0 0 20px;}
 li a{color:var(--ink);text-decoration:none;font-weight:600;border-bottom:1px solid var(--rule);}
 li a:hover{border-bottom-color:var(--ink);}

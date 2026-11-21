@@ -40,6 +40,8 @@ const PAPERS = {
       title: "The structure of FAC posets and the Aharoni–Korman conjecture",
       date: 2026,
 	  notes: [
+		{ name: "Annotated paper", url: "pdfs/fac-annotated.pdf" },
+		{ name: "Lean verification", url: "https://github.com/LawrenceHollom/lean-fac-posets/tree/main" },
 	  ]
     },
     {
@@ -47,8 +49,8 @@ const PAPERS = {
       title: "Hypercube geodesics with few colour changes",
       date: 2026,
 	  notes: [
-		{ name: "Lean verification", url: "https://github.com/LawrenceHollom/lean-norine/tree/main" },
 		{ name: "Annotated paper", url: "pdfs/norine-annotated.pdf" },
+		{ name: "Lean verification", url: "https://github.com/LawrenceHollom/lean-norine/tree/main" },
 		{ name: "Slides", url: "talk.html" },
 	  ]
     },
