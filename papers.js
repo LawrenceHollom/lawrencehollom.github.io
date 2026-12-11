@@ -33,6 +33,7 @@ const PAPERS = {
       title: "Proving the Komlós conjecture slowly",
       date: 2026,
 	  notes: [
+		{ name: "Annotated paper", url: "pdfs/komlos-annotated.pdf" },
 	  ]
     },
     {
